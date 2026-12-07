@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Vinicius 👋
 
-<!--
-**viniciusmarques850-lgtm/viniciusmarques850-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (Estácio), em transição de carreira para tecnologia. Busco meu primeiro estágio em desenvolvimento, em Campinas e região ou remoto.
 
-Here are some ideas to get you started:
+## Projeto principal
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Controle Financeiro para Pequenos Negócios**: sistema web com cadastro de entradas e saídas, resumo mensal e gráfico por categoria.
+Feito com Python, SQLite e Streamlit.
+[Ver demo](https://controle-financeiro-pequenos-negocios-jmxwjl9cghxhgink8xicev.streamlit.app/) · [Ver código](https://github.com/viniciusmarques850-lgtm/controle-financeiro-pequenos-negocios)
+
+## Com o que eu pratico
+
+Python · SQL (SQLite) · HTML · CSS · JavaScript · Git e GitHub · Streamlit
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/vinicius-marques2)
